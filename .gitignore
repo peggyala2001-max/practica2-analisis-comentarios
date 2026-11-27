@@ -1,0 +1,9 @@
+# Credenciales locales (usar env.example como plantilla)
+env
+.env
+
+# Archivos temporales de Office y Python
+~$*
+__pycache__/
+.ipynb_checkpoints/
+.venv/
